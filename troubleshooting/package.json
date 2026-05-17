@@ -1,0 +1,16 @@
+{
+  "name": "glean-agent-stream-example",
+  "version": "1.0.0",
+  "description": "Example of streaming responses from Glean Agents API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "eventsource-parser": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
