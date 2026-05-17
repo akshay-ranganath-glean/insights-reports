@@ -1,6 +1,6 @@
 # Glean API Tutorial
 
-A comprehensive tutorial project demonstrating how to integrate with the Glean API using both Python and Node.js. This project includes a Streamlit analytics dashboard, example scripts, interactive Jupyter notebooks, and debugging tools.
+A comprehensive tutorial project demonstrating how to integrate with the Glean API using Python. This project includes a Streamlit analytics dashboard, example scripts, and interactive Jupyter notebooks.
 
 ## Features
 
@@ -14,12 +14,10 @@ A comprehensive tutorial project demonstrating how to integrate with the Glean A
 ### 📚 Learning Resources
 - **Example Scripts**: Simple, focused examples of Glean API usage
 - **Jupyter Notebooks**: Interactive exploration and debugging of Glean APIs
-- **Troubleshooting Tools**: Node.js SSE streaming example for debugging agent responses
 
 ## Prerequisites
 
 - **Python**: 3.13 or higher
-- **Node.js**: 18.0.0 or higher (for troubleshooting tools)
 - **Glean Account**: API token and server URL
 
 ## Installation
@@ -49,21 +47,6 @@ Create a `.env` file in the project root:
 ```env
 GLEAN_API_TOKEN=your_api_token_here
 GLEAN_SERVER_URL=https://your-instance.glean.com
-```
-
-### 4. (Optional) Set up Node.js troubleshooting tools
-
-```bash
-cd troubleshooting
-npm install  # or yarn install
-```
-
-Create a `.env` file in the `troubleshooting/` directory:
-
-```env
-API_BASE_URL=https://your-instance.glean.com
-API_TOKEN=your_api_token_here
-AGENT_ID=your_agent_id_here
 ```
 
 ## Usage
@@ -106,15 +89,6 @@ Navigate to the `notebooks/` directory and open:
 - `001_chat.ipynb` - Chat API exploration
 - `002_get_insights.ipynb` - Insights API experimentation
 
-### Use Node.js Troubleshooting Tools
-
-```bash
-cd troubleshooting
-node index.js "What is our vacation policy?"
-```
-
-Set `DEBUG: true` in `index.js` to see raw SSE chunks and detailed event information.
-
 ## Project Structure
 
 ```
@@ -125,10 +99,6 @@ chat-tutorial/
 ├── notebooks/
 │   ├── 001_chat.ipynb              # Interactive chat API exploration
 │   └── 002_get_insights.ipynb      # Insights API experimentation
-├── troubleshooting/
-│   ├── index.js                     # Node.js SSE streaming debugger
-│   ├── package.json
-│   └── README.md
 ├── .env                             # Environment variables (create this)
 ├── pyproject.toml                   # Python dependencies
 └── README.md                        # This file
@@ -164,14 +134,6 @@ The Streamlit dashboard can visualize the following metrics:
 | `GLEAN_API_TOKEN` | Your Glean API authentication token | `glean_abc123...` |
 | `GLEAN_SERVER_URL` | Your Glean instance URL | `https://company.glean.com` |
 
-### Required (Node.js - Troubleshooting Tools)
-
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `API_BASE_URL` | Glean backend URL | `https://company.glean.com` |
-| `API_TOKEN` | Client API token | `glean_abc123...` |
-| `AGENT_ID` | The agent ID to run queries against | `agent_xyz789...` |
-
 ## Dependencies
 
 ### Python
@@ -181,10 +143,6 @@ The Streamlit dashboard can visualize the following metrics:
 - **jupyter** (>=1.1.1) - Interactive notebooks
 - **python-dotenv** (>=0.9.9) - Environment variable management
 - **pandas** - Data manipulation
-
-### Node.js
-- **dotenv** - Environment variable loading
-- **eventsource-parser** - Server-Sent Events parser for streaming
 
 ## Troubleshooting
 
@@ -206,7 +164,6 @@ The Streamlit dashboard can visualize the following metrics:
 
 - **Glean Client API**: [https://developers.glean.com/api/client-api/](https://developers.glean.com/api/client-api/)
 - **Insights API**: [https://developers.glean.com/api/client-api/insights/](https://developers.glean.com/api/client-api/insights/)
-- **Agents Streaming**: [https://developers.glean.com/api/client-api/agents/create-and-stream-run](https://developers.glean.com/api/client-api/agents/create-and-stream-run)
 
 ## License
 

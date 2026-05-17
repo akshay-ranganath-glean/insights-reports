@@ -23,3 +23,6 @@ wheels/
 node_modules/
 package-lock.json
 yarn-error.log
+
+# Troubleshooting tools (not tracked)
+troubleshooting/
