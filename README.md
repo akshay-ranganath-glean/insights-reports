@@ -31,14 +31,11 @@ cd chat-tutorial
 ### 2. Set up Python environment
 
 ```bash
-# Install dependencies using uv
+# Install dependencies using uv (recommended)
 uv sync
-
-# Or create a virtual environment manually
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-pip install -r pyproject.toml
 ```
+
+> **Note**: This project uses `uv` for dependency management. All commands should be run with `uv run` prefix (e.g., `uv run streamlit run main.py`).
 
 ### 3. Configure environment variables
 
@@ -54,7 +51,7 @@ GLEAN_SERVER_URL=https://your-instance.glean.com
 ### Run the Streamlit Dashboard
 
 ```bash
-streamlit run main.py
+uv run streamlit run main.py
 ```
 
 The dashboard will open in your browser at `http://localhost:8501`.
@@ -70,7 +67,7 @@ The dashboard will open in your browser at `http://localhost:8501`.
 
 ```bash
 # Basic chat API example
-python examples/001_hello_chat.py
+uv run python examples/001_hello_chat.py
 ```
 
 This will send a query to the Glean chat API and save the response to `resp.txt`.
@@ -79,10 +76,10 @@ This will send a query to the Glean chat API and save the response to `resp.txt`
 
 ```bash
 # Start Jupyter
-jupyter notebook
+uv run jupyter notebook
 
 # Or use Jupyter Lab
-jupyter lab
+uv run jupyter lab
 ```
 
 Navigate to the `notebooks/` directory and open:

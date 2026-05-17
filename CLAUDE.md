@@ -31,13 +31,13 @@ Required environment variables in `.env`:
 uv sync
 
 # Run the Streamlit dashboard
-streamlit run main.py
+uv run streamlit run main.py
 
 # Run a simple chat example
-python examples/001_hello_chat.py
+uv run python examples/001_hello_chat.py
 
 # Work with Jupyter notebooks
-jupyter notebook
+uv run jupyter notebook
 ```
 
 ## Architecture
@@ -62,6 +62,7 @@ Streamlit dashboard that fetches and visualizes Glean usage metrics:
 ## Key Dependencies
 
 - **Python**: glean-api-client (>=0.12.24), streamlit, plotly, jupyter
+- **uv**: I like to use `uv` and not reply on `python pip`. So ensure all commands are initialized with `uv` like `uv run streamlit`.
 
 ## API References
 
